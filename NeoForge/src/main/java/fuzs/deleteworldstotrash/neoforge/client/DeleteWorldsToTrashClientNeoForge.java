@@ -17,7 +17,7 @@ public class DeleteWorldsToTrashClientNeoForge {
 
     private static void registerLoadingHandlers(IEventBus eventBus) {
         eventBus.addListener((final GatherDataEvent.Client event) -> {
-            event.addProvider(output -> new ModLanguageProvider(DeleteWorldsToTrash.MOD_ID, output));
+            event.addProvider(output -> new ModLanguageProvider(output));
         });
     }
 }
